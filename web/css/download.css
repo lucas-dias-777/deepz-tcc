@@ -1,0 +1,164 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* PALETA DE CORES DA MARCA */
+:root {
+    --azul-petroleo: #003459;
+    --laranja-vivo: #FF6B00;
+    --azul-escuro: #002244;
+    --texto-branco: #FFFFFF;
+    --cinza-card: rgba(255, 255, 255, 0.06);
+}
+
+/* ======== NAVBAR ======== */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    color: white;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--laranja-vivo);
+}
+
+.btn {
+    background: var(--laranja-vivo);
+    border-radius: 25px;
+    padding: 10px 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff8533;
+}
+
+/* ======== BACKGROUND IGUAL AO HERO DO SITE ======== */
+.apps-hero {
+    height: 100vh;
+    width: 100%;
+    background: url('img/fundo.png') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65); /* mais escuro para não roubar atenção do site */
+}
+
+/* ======== SEÇÃO ======== */
+.apps-section {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+}
+
+.titulo {
+    font-size: 48px;
+    margin-bottom: 50px;
+}
+
+/* ======== CARDS ======== */
+.apps-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card-app {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 35px 45px;
+    border-radius: 20px;
+    width: 340px;
+    text-align: center;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    transition: 0.3s;
+}
+
+.card-app:hover {
+    transform: translateY(-6px);
+    border-color: var(--laranja-vivo);
+}
+
+.card-app h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Ícones apps */
+.app-icon {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+/* Botões */
+.download-buttons img {
+    width: 150px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* DIFERENÇA DE IDENTIDADE VISUAL */
+/* Cliente → Azul */
+.cliente {
+    border-top: 4px solid #0073A8;
+}
+
+/* Motorista → Laranja */
+.motorista {
+    border-top: 4px solid #FF6B00;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .titulo {
+        font-size: 36px;
+    }
+}

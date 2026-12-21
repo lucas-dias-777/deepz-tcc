@@ -1,0 +1,66 @@
+/* Estilos básicos para centralizar o formulário e configurar o body */
+body { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    background: #f4f4f4; 
+    margin: 0; /* Garante que não haja margem padrão */
+}
+h1, p{
+    color: #FF6B00;
+}
+
+/* O container principal do formulário */
+.login-container { 
+    width: 350px; 
+    padding: 40px; 
+    background: white; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    text-align: center; 
+}
+
+/* Estilo dos campos de entrada e botão */
+.login-container input[type="email"], 
+.login-container button { 
+    width: 100%; 
+    padding: 12px; 
+    margin: 10px 0; 
+    border-radius: 6px; 
+    border: 1px solid #ddd; 
+    box-sizing: border-box; 
+    font-size: 15px; /* Define um tamanho de fonte consistente */
+}
+
+/* Estilo específico do botão de envio */
+.login-container button { 
+    background-color: #FF6B00; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    font-size: 16px; 
+    transition: background-color 0.3s ease; /* Adiciona transição para o hover */
+}
+
+/* Efeito de hover */
+.login-container button:hover { 
+    background-color: #0056b3; 
+}
+
+/* Estilo para a mensagem de erro/sucesso */
+.login-container p {
+    margin-bottom: 20px;
+}
+
+/* Estilo do link 'Voltar' */
+.login-container a.voltar {
+    display: block;
+    margin-top: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-size: 14px;
+}
+.login-container a.voltar:hover {
+    text-decoration: underline;
+}

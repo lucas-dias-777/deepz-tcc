@@ -1,0 +1,508 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* cores */
+:root {
+  --laranja: #ff6b00;
+  --azul: #002b5b;
+  --cinza-claro: #f4f4f4;
+  --branco: #fbffff;
+  --preto: #0a0a0a;
+}
+
+/* navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  color: white;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--laranja);
+}
+
+.btn {
+  background: var(--laranja);
+  border-radius: 25px;
+  padding: 10px 25px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff8533;
+}
+
+/* hero (bootstrap) */
+.hero {
+  height: 100vh;
+  width: 100%;
+  background: url("../img/fundo.png") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 64px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-content a {
+  margin-top: 40px;
+  display: inline-block;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #f1f1f1;
+}
+
+/* parte dos serviços */
+.servicos {
+  background: var(--cinza-claro);
+  padding: 100px 80px;
+  text-align: center;
+}
+
+.servicos h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: var(--azul);
+}
+
+.servicos p {
+  color: #333;
+  margin-bottom: 50px;
+}
+
+/* parte do quem é você */
+.quem-e {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cinza-claro);
+  padding: 100px 20px;
+  text-align: left;
+}
+
+.quem-e .container {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.quem-e h2 {
+  font-size: 48px;
+  color: var(--azul);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.quem-e p {
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.accordion {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.accordion-item + .accordion-item {
+  border-top: 1px solid #e6e6e6;
+}
+
+.accordion-header {
+  width: 100%;
+  text-align: left;
+  background: white;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--azul);
+  padding: 20px 25px;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+  display: block;
+}
+
+.accordion-header::after {
+  content: "+";
+  position: absolute;
+  right: 25px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  color: var(--laranja);
+  transition: transform 0.3s;
+}
+
+.accordion-item.active .accordion-header::after {
+  content: "–";
+}
+
+.accordion-header:hover {
+  background: #fafafa;
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  background: #fff;
+  padding: 0 25px;
+  color: #444;
+  line-height: 1.6;
+  transition:
+    max-height 0.35s ease,
+    padding 0.25s;
+}
+
+.accordion-item.active .accordion-content {
+  max-height: 400px;
+  padding: 20px 25px;
+}
+
+.saiba-mais {
+  display: block;
+  width: fit-content;
+  margin: 50px auto 0;
+  background: var(--laranja);
+  padding: 12px 35px;
+  border-radius: 25px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.saiba-mais:hover {
+  background: #ff8533;
+}
+
+/* parte do baixar aplicativo*/
+.aplicativo {
+  background: url("img/app-bg.png") center/cover no-repeat;
+  color: white;
+  position: relative;
+  text-align: center;
+  padding: 150px 40px;
+}
+
+.aplicativo .overlay {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.aplicativo .content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: auto;
+}
+
+.aplicativo h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.aplicativo p {
+  margin-bottom: 30px;
+}
+
+/* parte do contato */
+.contato {
+  padding: 100px 80px;
+  background: var(--branco);
+  text-align: center;
+}
+
+.contato h2 {
+  color: var(--azul);
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.contato form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contato input,
+.contato textarea {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.contato button {
+  background: var(--laranja);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contato button:hover {
+  background: #ff8533;
+}
+
+/* footer */
+.footer {
+  background: var(--azul);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* deixar o site responsivo */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .quem-e h2 {
+    font-size: 34px;
+  }
+
+  .quem-e {
+    padding: 60px 16px;
+  }
+
+  /* Container dos botões da direita */
+  .auth-buttons {
+    display: flex;
+    gap: 12px; /* distância entre os botões */
+    align-items: center;
+  }
+
+  /* No celular, empilha um embaixo do outro */
+  @media (max-width: 768px) {
+    .auth-buttons {
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 15px;
+    }
+  }
+}
+
+/* ==========================================
+   PÁGINA DE SERVIÇOS (ABAS)
+   ========================================== */
+
+.tabs-container {
+  padding: 60px 0;
+  text-align: center;
+  background: #fff;
+  min-height: 80vh;
+}
+
+.nav-servicos {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Botões de Perfil */
+.tab-btn {
+  padding: 12px 25px;
+  border: 2px solid #ff6b00;
+  background: transparent;
+  color: #ff6b00;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.tab-btn.active {
+  background: #ff6b00;
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+}
+
+/* Controle de Exibição */
+.tab-content {
+  display: none;
+  max-width: 1100px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease-in-out;
+  padding: 20px;
+}
+
+.active-content {
+  display: block;
+}
+
+/* Cards de Informação (Estilo Lalamove) */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card-info {
+  background: #fff;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card-info:hover {
+  transform: translateY(-5px);
+  border-color: #ff6b00;
+}
+
+.card-info img {
+  width: 70px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.card-info h4 {
+  color: #002147; /* Azul escuro da sua marca */
+  margin-bottom: 15px;
+  font-size: 1.25rem;
+}
+
+.card-info p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+.highlight-orange {
+  color: #ff6b00;
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.btn-voltar {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 20px;
+  border: 1px solid var(--azul);
+  color: var(--azul);
+  border-radius: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-voltar:hover {
+  background: var(--azul);
+  color: white;
+}
+
+/* ── Ajustes de cor para fundo escuro do servicos.php ── */
+.tabs-container h2,
+.tabs-container h3 {
+  color: #ffffff !important;
+}
+
+.tabs-container p {
+  color: rgba(255,255,255,0.75) !important;
+}
+
+.tab-btn {
+  border-color: #ff6b00;
+  color: #ff6b00;
+}
+
+.tab-btn.active {
+  background: #ff6b00;
+  color: #fff;
+}

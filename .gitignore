@@ -1,0 +1,20 @@
+# Compilação e IDE
+bin/
+obj/
+.vs/
+*.user
+packages/
+
+# Dependências
+vendor/
+node_modules/
+
+# Uploads e dados locais
+uploads/
+*.bak
+*.log
+
+# Segredos e configuração local
+.env
+config.local.php
+appsettings.local.json

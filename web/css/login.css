@@ -1,0 +1,160 @@
+/* Fundo */
+body {
+  margin: 0;
+  padding: 0;
+  background: #0073A8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Container geral */
+.container {
+  background: #003459;
+  padding: 40px;
+  width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.logo {
+  width: 140px;
+  margin-bottom: 20px;
+}
+
+/* CAIXA CENTRAL */
+.login-box {
+  width: 100%;
+}
+
+/* Inputs */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #F3F3F3;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  flex: 1;
+  border: none;
+  background: none;
+  font-size: 15px;
+  outline: none;
+}
+
+.select-pais {
+  border: none;
+  background: none;
+  font-size: 15px;
+  margin-right: 10px;
+  outline: none;
+}
+
+/* Olho da senha */
+.eye {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* Esqueceu a senha */
+.forgot {
+  display: block;
+  text-align: left;
+  font-size: 13px;
+  margin-bottom: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+/* Botão Entrar */
+.btn-entrar {
+  width: 100%;
+  padding: 14px;
+  background: #FF6B00;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.btn-entrar:hover {
+  background: #ff7f26;
+}
+
+/* Ou */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.divider span {
+  margin: 0 10px;
+  font-size: 14px;
+  color: #666;
+}
+
+.divider:before,
+.divider:after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #DDD;
+}
+
+/* Botões sociais */
+.btn-social {
+  width: 100%;
+  background: white;
+  border: 1px solid #DDD;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-social img {
+  width: 20px;
+}
+
+.facebook {
+  border-color: #1877f2;
+}
+
+.google {
+  border-color: #db4437;
+}
+
+/* Criar conta */
+.criar {
+  margin-top: 15px;
+  font-size: 14px;
+  color: white;
+}
+
+.criar a {
+  color: #FF6B00;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.criar a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Deepz</title>
+    <link rel="stylesheet" href="css/cadastro.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h1>Entrar</h1>
+
+      <form id="form-login" class="form active" onsubmit="return false;">
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="Seu e-mail"
+          required
+        />
+        <input
+          type="password"
+          name="senha"
+          id="senha"
+          placeholder="Senha"
+          required
+        />
+        <a href="php/esqueci_senha.php" id="esqueciSenha"
+          >Esqueci minha senha</a
+        >
+        <button type="submit" id="btn-login">Entrar</button>
+        <div class="msg-login" id="msg-login">
+          Dados incorretos. Verifique e tente novamente.
+        </div>
+      </form>
+
+      <a href="php/cadastro.php" class="btn-criar">Criar uma Conta</a>
+      <a href="php/index.php" class="voltar">← Voltar ao site</a>
+    </div>
+
+    <script src="javascript/jquery-3.7.1.js"></script>
+    <script>
+      $(document).ready(function () {
+        $("#form-login").on("submit", function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+
+          var btn = $("#btn-login");
+          var msg = $("#msg-login");
+
+          msg.hide();
+          btn.text("Entrando...").prop("disabled", true);
+
+          $.ajax({
+            url: "php/valida_login.php",
+            type: "POST",
+            data: { email: $("#email").val(), senha: $("#senha").val() },
+            dataType: "json",
+            success: function (response) {
+              if (response.sucesso) {
+                window.location.href = "php/index.php";
+              } else {
+                msg.fadeIn(300);
+                btn.text("Entrar").prop("disabled", false);
+                $("#senha").val("").focus();
+              }
+            },
+            error: function () {
+              msg.text("Erro de conexão. Tente novamente.").fadeIn(300);
+              btn.text("Entrar").prop("disabled", false);
+            },
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

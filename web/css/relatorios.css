@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primaria:   #0a1628;
+  --secundaria: #FF6B00;
+  --azul:       #0d2137;
+  --texto:      #FFFFFF;
+  --texto-suave:#a0aec0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(160deg, #060e1a 0%, #0d2137 100%);
+  min-height: 100vh;
+  color: var(--texto);
+  padding: 40px 24px;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* ── Cabeçalho ── */
+.relatorio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.relatorio-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.relatorio-header h1 span {
+  color: var(--secundaria);
+}
+
+.btn-pdf {
+  background: var(--secundaria);
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s;
+  box-shadow: 0 4px 14px rgba(255,107,0,0.3);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.btn-pdf:hover {
+  background: #e85f00;
+  transform: translateY(-1px);
+}
+
+/* Linha decorativa */
+.divider {
+  height: 2px;
+  background: linear-gradient(90deg, var(--secundaria), transparent);
+  border-radius: 2px;
+  margin-bottom: 32px;
+}
+
+/* ── Cards de resumo ── */
+.resumo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.resumo-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 24px 20px;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+
+.resumo-card:hover {
+  border-color: rgba(255,107,0,0.3);
+}
+
+.resumo-card .label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--texto-suave);
+  margin-bottom: 10px;
+}
+
+.resumo-card .valor {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.resumo-card .valor.laranja {
+  color: var(--secundaria);
+}
+
+/* ── Tabela ── */
+.tabela-wrapper {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead tr {
+  background: rgba(255,255,255,0.05);
+}
+
+thead th {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--texto-suave);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+tbody tr {
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  transition: background 0.15s;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: rgba(255,107,0,0.04);
+}
+
+tbody td {
+  padding: 14px 18px;
+  font-size: 13px;
+  color: #cbd5e0;
+  vertical-align: middle;
+}
+
+tbody td:first-child {
+  font-weight: 600;
+  color: var(--texto-suave);
+  font-size: 12px;
+}
+
+/* Badge de status */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.badge.concluido {
+  background: rgba(40,167,69,0.15);
+  color: #51cf66;
+  border: 1px solid rgba(40,167,69,0.25);
+}
+
+.badge.pendente {
+  background: rgba(255,193,7,0.15);
+  color: #ffd43b;
+  border: 1px solid rgba(255,193,7,0.25);
+}
+
+.badge.cancelado {
+  background: rgba(220,53,69,0.15);
+  color: #ff6b6b;
+  border: 1px solid rgba(220,53,69,0.25);
+}
+
+/* Valor na tabela */
+.td-valor {
+  font-weight: 600;
+  color: #fff !important;
+}
+
+/* Sem dados */
+.sem-dados {
+  text-align: center;
+  padding: 48px;
+  color: var(--texto-suave);
+  font-size: 14px;
+}
+
+/* ── Botão Voltar ── */
+.btn-voltar {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 11px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid rgba(255,107,0,0.4);
+  color: var(--secundaria);
+  background: transparent;
+  transition: all 0.25s;
+}
+
+.btn-voltar:hover {
+  background: rgba(255,107,0,0.1);
+  border-color: var(--secundaria);
+}

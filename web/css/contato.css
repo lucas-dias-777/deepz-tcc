@@ -1,0 +1,71 @@
+/* Seção Fale Conosco - Deepz */
+.secao-contato {
+  padding: 60px 0;
+  text-align: center;
+  background: #fff;
+}
+
+.secao-contato h2 {
+  color: #003366;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.secao-contato p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Botão Profissional Laranja */
+.btn-contato-main {
+  background-color: #ff6b00; /* Cor padrão Deepz */
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition:
+    transform 0.3s,
+    background 0.3s;
+  box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+}
+
+.btn-contato-main:hover {
+  background-color: #e66000;
+  transform: translateY(-2px);
+}
+
+/* Estilo dos Inputs do Formulário */
+.wrapper-contato {
+  display: none; /* Escondido por padrão para o AJAX revelar */
+  margin-top: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.input-deepz {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  box-sizing: border-box;
+}
+
+.input-deepz:focus {
+  border-color: #ff6b00;
+  outline: none;
+}
+
+#msg-sucesso {
+  display: none;
+  color: #28a745;
+  font-weight: bold;
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
